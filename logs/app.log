@@ -1,0 +1,18 @@
+[2026-11-29 21:28:08.512] [INFO   ] [main] Aplicacion iniciada
+[2026-11-29 21:28:08.513] [WARNING] [main] Memoria al 85%
+[2026-11-29 21:28:08.514] [ERROR  ] [main] No se pudo conectar a la base de datos
+[2026-11-29 21:28:08.522] [INFO   ] [Componente-4] mensaje 1 del componente 4
+[2026-11-29 21:28:08.522] [INFO   ] [Componente-4] mensaje 2 del componente 4
+[2026-11-29 21:28:08.522] [INFO   ] [Componente-4] mensaje 3 del componente 4
+[2026-11-29 21:28:08.523] [INFO   ] [Componente-5] mensaje 1 del componente 5
+[2026-11-29 21:28:08.523] [INFO   ] [Componente-5] mensaje 2 del componente 5
+[2026-11-29 21:28:08.524] [INFO   ] [Componente-3] mensaje 1 del componente 3
+[2026-11-29 21:28:08.524] [INFO   ] [Componente-3] mensaje 2 del componente 3
+[2026-11-29 21:28:08.525] [INFO   ] [Componente-3] mensaje 3 del componente 3
+[2026-11-29 21:28:08.525] [INFO   ] [Componente-2] mensaje 1 del componente 2
+[2026-11-29 21:28:08.525] [INFO   ] [Componente-2] mensaje 2 del componente 2
+[2026-11-29 21:28:08.526] [INFO   ] [Componente-2] mensaje 3 del componente 2
+[2026-11-29 21:28:08.526] [INFO   ] [Componente-1] mensaje 1 del componente 1
+[2026-11-29 21:28:08.526] [INFO   ] [Componente-1] mensaje 2 del componente 1
+[2026-11-29 21:28:08.527] [INFO   ] [Componente-1] mensaje 3 del componente 1
+[2026-11-29 21:28:08.527] [INFO   ] [Componente-5] mensaje 3 del componente 5
